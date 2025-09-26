@@ -1,0 +1,60 @@
+/* Cowboy Style Theme */
+body {
+  font-family: 'Georgia', serif;
+  background-color: #fdf6ec;
+  color: #3e2c1c;
+}
+
+/* Navbar */
+.cowboy-navbar {
+  background: #2b1d14;
+  border-bottom: 3px solid #d4a373;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee') center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+}
+
+/* Buttons */
+.cowboy-btn {
+  background-color: #d4a373;
+  color: #2b1d14;
+  border: none;
+  font-weight: bold;
+}
+.cowboy-btn:hover {
+  background-color: #a47148;
+  color: white;
+}
+
+/* Cards */
+.cowboy-card {
+  border: 2px solid #d4a373;
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+.cowboy-card:hover {
+  transform: scale(1.05);
+}
+
+/* Form */
+.cowboy-form input, 
+.cowboy-form textarea {
+  border: 2px solid #d4a373;
+}
+.cowboy-form input:focus, 
+.cowboy-form textarea:focus {
+  border-color: #a47148;
+  box-shadow: 0 0 5px #a47148;
+}
+
+/* Footer */
+.cowboy-footer {
+  border-top: 3px solid #d4a373;
+}
